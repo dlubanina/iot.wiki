@@ -1,0 +1,1 @@
+It's my technical diary - use at your own risk, no support, no help, no hope :)
